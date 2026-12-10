@@ -53,9 +53,9 @@ The repository is organized as shown below. Before running either the action rec
 
 To access the full dataset for non-commercial scientific research, please submit a data request [here](https://docs.google.com/forms/d/e/1FAIpQLSf30FV5pyhGQac8C5tSM2dW17n7j4xpB_2sNu9UnkeBYdW93Q/viewform?usp=sharing&ouid=116164636450166882978). You should receive an automated email with further instructions.
 
-Note: Some institutional email servers may block automated emails. If you do not receive the email, please check your spam folder or try submitting the form again using a personal email address.
+**Note**: Some institutional email servers may block automated emails. If you do not receive the email, please check your spam folder or try submitting the form again using a personal email address.
 
-Commercial use: For commercial use or licensing inquiries, please contact [Behavini](mailto:contact@behavini.ai) and [Martin Giese](mailto:martin.giese@uni-tuebingen.de).
+**Commercial use**: For commercial use or licensing inquiries, please contact [Behavini](mailto:contact@behavini.ai) and [Martin Giese](mailto:martin.giese@uni-tuebingen.de).
 
 If you are only interested in the reconstructed pose priors and mesh models, please refer to the Pose Priors Only section below.
 
