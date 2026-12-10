@@ -68,14 +68,6 @@ If you are only interested in the reconstructed pose priors and mesh models, ple
     └── src/       # Core source code and utilities
 ```
 
-:warning: **Note on dataset availability**
-
-External access to the university servers is currently restricted. Therefore, I am temporarily unable to share the dataset.
-
-Please feel free to register your interest by filling out the <a href="https://docs.google.com/forms/d/e/1FAIpQLSf30FV5pyhGQac8C5tSM2dW17n7j4xpB_2sNu9UnkeBYdW93Q/viewform?usp=sharing&ouid=116164636450166882978"> dataset request </a> form. Once external access is restored, I will provide you with a download link.
-
-Thank you for your patience and understanding!
-
 
 ### Dataset Structure
 
@@ -96,6 +88,8 @@ The dataset is divided into the original BigMaQ recordings (`BigMaQ_rec`) and th
     ├── Actions/
     └── tracked_actions.csv
 ```
+
+**Note:** The dataset is provided as individual TAR archives in the cloud storage. Extract the archives without creating additional enclosing folders to ensure that the resulting directory structure matches the layout shown above (e.g., avoid `Session1/Session1/`).
 
 The BigMaQ recordings are organized into recording sessions. Each session corresponds to entries in `dataset_overview.csv`. Geometric camera calibrations are stored in `Calibration/`, color calibration files in `ColorCalibration/`, and low- and high-poly individual fits in `IndividualFits/`.
 
