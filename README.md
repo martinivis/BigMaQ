@@ -57,8 +57,6 @@ To access the full dataset for non-commercial scientific research, please submit
 
 **Commercial use**: For commercial use or licensing inquiries, please contact [Behavini](mailto:contact@behavini.ai) and [Martin Giese](mailto:martin.giese@uni-tuebingen.de).
 
-If you are only interested in the reconstructed pose priors and mesh models, please refer to the Pose Priors Only section below.
-
 
 ```text
 .
@@ -110,11 +108,11 @@ pose_reconstruction/data/Mesh/
 
 ### Pose Priors Only
 
-If you are only interested in the reconstructed pose priors and do not require access to the original video recordings, we provide a lightweight archive containing the latest pose reconstructions of the BigMaQ dataset.
+If you are only interested in the reconstructed pose priors and do not require access to the original video recordings, you can selectively download the relevant archive (**BigMaQ_latest_pose_reconstructions**) from the dataset's cloud storage.
 
 Compared to the reconstructions used in the paper, this release additionally incorporates joint angle limits and multi-view keypoint tracklet processing.
 
-To match the expected directory structure, create the following folders and extract the archive into `BigMaQ_rec/`:
+Extract the archives into BigMaQ_rec/ and place dataset_overview.csv in the same directory to match the expected directory structure:
 
 ```text
 BigMaQ/
@@ -124,9 +122,7 @@ BigMaQ/
 |   dataset_overview.csv
 ```
 
-The latest pose reconstructions can be downloaded from:
-
-https://zenodo.org/records/20649324
+Access to these files can be requested using the same data request form described above.
 
 
 ### Pose Reconstruction
