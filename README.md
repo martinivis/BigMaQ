@@ -50,7 +50,11 @@ python -m pip install -e .
 
 
 The repository is organized as shown below. Before running either the action recognition or pose reconstruction pipelines, please configure the dataset location in the corresponding JSON configuration files within the `cfgs` folders.
-To access the full dataset, please submit a data request [here](https://docs.google.com/forms/d/e/1FAIpQLSf30FV5pyhGQac8C5tSM2dW17n7j4xpB_2sNu9UnkeBYdW93Q/viewform?usp=sharing&ouid=116164636450166882978).
+
+To access the full dataset, please submit a data request [here](https://docs.google.com/forms/d/e/1FAIpQLSf30FV5pyhGQac8C5tSM2dW17n7j4xpB_2sNu9UnkeBYdW93Q/viewform?usp=sharing&ouid=116164636450166882978). You will automatically receive an email containing the download link.
+
+**Note**: Some institutional email servers may block automated emails. If you do not receive the email, please check your spam folder or try submitting the form again using a personal email address.
+
 If you are only interested in the reconstructed pose priors and mesh models, please refer to the **Pose Priors Only** section below.
 
 ```text
